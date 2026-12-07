@@ -1,0 +1,6 @@
+{
+  "name": "ScanReminder AI",
+  "description": "Scan any timetable or schedule to automatically extract dates, times, and activities, and create timely reminders with notifications.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
